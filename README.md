@@ -1,6 +1,6 @@
 # FinCrime Suite
 
-**A self-built, end-to-end AML/CFT compliance pipeline** — an open-source, multi-agent system that takes a transaction from ingestion through detection, human-reviewed case escalation, and a filed Suspicious Activity Report, with every step logged for audit.
+**A self-built, end-to-end AML/CFT compliance pipeline** — an open-source based, multi-agent system that takes a transaction from ingestion through detection, human-reviewed case escalation, and a filed Suspicious Activity Report, with every step logged for audit.
 
 > 📄 This is a **documentation showcase repository** — project write-ups, screenshots, and diagrams only. No source code is included here.
 
